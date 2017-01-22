@@ -9,14 +9,14 @@ If no string is given as an argument, the delimiter is set to ` ` (a space).
 
 This delimiter is then used to parse the code into commands, 1 command per token. 
 
-For example, if the delimiter was "(s|fe)+" (matches "s" or "fe" repeated 1 or more times) and the code was:
+For example, if the delimiter was `(s|fe)+` (matches `s` or `fe` repeated 1 or more times) and the code was:
 
 	&s(0fe?`
 
-The commands would be "&", "(0", and "?`", in that order.
+The commands would be <code>&, (0, and ?`</code>, in that order.
 There is no need to put a delimiter at the beginning and end of the code.
 
-Commands do one of 32 things, depending on the sum of the ASCII values of their characters % 32. Therefore, "03" is the same as "30" and "12", etc.
+Commands do one of 32 things, depending on the sum of the ASCII values of their characters % 32. Therefore, `03` is the same as `3 0` and `12`, etc.
 
 Here is a table of all 32 commands, what they do, and their [Befunge](http://quadium.net/funge/spec98.html#Quickref) equivalents. It will come in handy later:
 
@@ -67,8 +67,7 @@ Here is a table of all 32 commands, what they do, and their [Befunge](http://qua
 	   31	|	@	|	End the program.
 	===========================================
 
-In the example above, we execute the commands 6, 24, and 31. This pushes 6, prints it, and ends the program. Pretty simple, right?
-
+In the example above, we execute the commands `6, 24, and 31`. This pushes 6, prints it, and ends the program. Pretty simple, right?
 
 
 If the end of the program is reached, execution doesn't end. Instead, we loop back around to the beginning and start again, keeping the stack the same.
@@ -79,9 +78,9 @@ The following is a cat program that uses this mechanic:
     Argument: #
     	Code: 7#/##1#3#>#?#9
 
-This translates to commands 23, 15, 0, 17, 19, 30, 31, 25
+This translates to commands `23, 15, 0, 17, 19, 30, 31, 25`
 
-Note that "##" translated into command 0, because there were no characters in that token.
+Note that `##` translated into command 0, because there were no characters in that token.
 This is the fastest way to push 0.
 
 	23		gets char input (C)
@@ -140,29 +139,29 @@ Explanation:
 
 
 Here's another example - we want to push the string "I'm #1!" onto the stack, but for whatever reason, "#" happens to be out delimiter.
-We can't just do ":#I'm #1!", because that's actually 3 commands: it pushes "I'm ", and then not the top of the stack! Not what we want.
+We can't just do `:#I'm #1!`, because that's actually 3 commands: it pushes "I'm ", and then nots the top of the stack! Not what we want.
 
 One way to fix this is to split the string into parts, and push the delimiter when we need to:
 
     Argument: #
     	Code: :#1!#;#1#0#:#I'm 
 
-Remember to put the parts in the correct order, as they are pushed backwards. We don't want "1!#I'm " to be printed later
+Remember to put the parts in the correct order, as they are pushed backwards. We don't want `1!#I'm ` to be printed later.
 Also keep in mind that command 27 first pushes a -1, so we had to switch the top 2 and throw it away.
 
 
 Now you might be noticing that it takes a lot of characters to do things because of all the token separators.
 You may also have noticed that we have only used single-character regexes so far.
 
-Let's fix both of those.
+Let's fix both of those:
 
     Argument: [ -?]
     	Code: %A&B'C(D)[)Z>^8Q?\
 
-First off, the regex: [ -?] matches a character in the ASCII range 32 - 63.
+First off, the regex: `[ -?]` matches a character in the ASCII range 32 - 63.
 In this case, it matches every other character in the code, starting with the first.
 
-so the tokens are "", A, B, C, D, [, Z, ^, Q, and \
+so the tokens are `, A, B, C, D, [, Z, ^, Q, and \` (that's a 0 length token at the beginning)
 
 Which correspond with the following commands:
 
@@ -175,7 +174,7 @@ Which correspond with the following commands:
 
 *The stack can only hold integers, so "abcd" just means that the ASCII for a, b, c, and d are on the stack in that order.
 
-So now the tokens are %, &, ', (, ), ), >, 8, and ?
+So the next tokens are `%, &, ', (, ), ), >, 8, and ?`
 
 Which correspond to:
 
