@@ -18,6 +18,8 @@ There is no need to put a delimiter at the beginning and end of the code.
 
 Commands do one of 32 things, depending on the sum of the ASCII values of their characters % 32. Therefore, "03" is the same as "30" and "12", etc.
 
+Here is a table of all 32 commands, what they do, and their [Befunge](http://quadium.net/funge/spec98.html#Quickref) equivalents. It will come in handy later:
+
 	===========================================
 	  Sum %	|Befunge|
 	   32	|Eqivlnt|	Effect
