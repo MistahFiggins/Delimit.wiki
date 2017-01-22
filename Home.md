@@ -39,7 +39,7 @@ Here is a table of all 32 commands, what they do, and their [Befunge](http://qua
 	   11	|	-	|	Pop a and b, push (b - a)
 	   12	|	*	|	Pop a and b, push (b * a)
 	   13	|	/	|	Pop a and b, push (b / a) In case of / by 0, exit with error code 1
-	   14	|	%	|	Pop a and b, push (b % a) In case of % by 0, exit with error code 2
+	   14	|	%	|	Pop a and b, push (b % a) In case of % by 0, exit with error code 1
 			|		|	
 	   15	|	:	|	Pop a, push a, push a
 	   16	|	$	|	Pop a
