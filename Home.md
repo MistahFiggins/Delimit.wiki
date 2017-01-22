@@ -5,7 +5,7 @@ Del|m|t is a 1 dimensional stack based language, in which the source code is par
 The stack is padded with an infinite amount of 0s so popping an empty stack gives 0.
 
 The starting delimiter is specified as a command line argument.
-If no string is given as an argument, the delimiter is set to " " (a space).
+If no string is given as an argument, the delimiter is set to ` ` (a space).
 
 This delimiter is then used to parse the code into commands, 1 command per token. 
 
