@@ -32,8 +32,7 @@ For reference, here are all the 32 commands, their number, and some of the chara
      y Y 9	|   25	|	Pop a. Print the character with ASCII value |a| to StdOut
      z Z :	|   26	|	Push the ASCII values of the next token backwards onto the stack. Do not execute that token.
      { [ ;	|   27	|	Push -1. Push the current delimiter backwards onto the stack
-     | \ <	|   28	|	Pop values v1, v2, etc until vN <0. Set the delimiter to the string with ASCII values v1, v2, ... v(N-1). This is the inverse of #27
-    		|		|	This will exit with an error code of 2 if the delimiter is invalid regex
+     | \ <	|   28	|	Pop values v1, v2, etc until vN <0. Set the delimiter to the string with ASCII values v1, v2, ... v(N-1). This will exit with an error code of 2 if the delimiter is invalid regex
      } ] =	|   29	|	Pop a. Do not execute the next a commands.
      ~ ^ >	|   30	|	Pop a. Execute the next command a times. Skip the next command. (i.e. don't execute it (a+1) total)
        _ ?	|   31	|	End the program.
