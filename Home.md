@@ -41,7 +41,7 @@ Here is a table of all 32 commands, what they do, and their [Befunge](http://qua
 	   19	|	`	|	Pop a and b. Push 1 iff (b > a), else push 0
 			|		|	
 	   20	|	g	|	Pop x. Push the ASCII value of the character at pos x. Positions <0 are used purely for memory
-	   21	|	p	|	Pop x and v.  the character at pos x to ASCII value v. Positions <0 are used purely for memory
+	   21	|	p	|	Pop x and v. Set the character at pos x to ASCII value v. Positions <0 are used purely for memory
 			|		|
 	   22	|	&	|	Push the next valid integer from StdIn, if there is one. Pushes -1 on EOF or non-integer. Consumes a trailing space if there is one. 
 	   23	|	~	|	Push the ASCII value of the next character from StdIn. Pushes -1 on EOF
