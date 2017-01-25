@@ -25,7 +25,7 @@ For reference, here are all the 32 commands, their number, and some of the chara
      r R 2	|   18	|	Pop a. If a == 0, push 1. Else, push 0
      s S 3	|   19	|	Pop a and b. Push 1 iff (b > a), else push 0
      t T 4	|   20	|	Pop x. Push the ASCII value of the character at pos x. Positions <0 are used purely for memory
-     u U 5	|   21	|	Pop x and v.  the character at pos x to ASCII value v. Positions <0 are used purely for memory
+     u U 5	|   21	|	Pop x and v. Set the character at pos x to ASCII value v. Positions <0 are used purely for memory
      v V 6	|   22	|	Push the next valid integer from StdIn, if there is one. Pushes -1 on EOF or non-integer. Consumes a trailing space if there is one. 
      w W 7	|   23	|	Push the ASCII value of the next character from StdIn. Pushes -1 on EOF
      x X 8	|   24	|	Pop a. Print a to StdOut as an integer. Print a space.
