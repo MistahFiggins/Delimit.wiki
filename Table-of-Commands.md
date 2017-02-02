@@ -37,3 +37,5 @@ For reference, here are all the 32 commands, their number, and some of the chara
      ~ ^ >	|   30	|	Pop a. Execute the next command a times. Skip the next command. (i.e. don't execute it (a+1) total)
        _ ?	|   31	|	End the program.
     ===================================================
+
+Also, [here](https://tio.run/nexus/befunge-98#@1@nbe2gp6qgbq38/39IfnZqnoJHalEqAA) is a program that will Tell you what command a given token will be translated to. Just put the token in the "input" slot
