@@ -39,3 +39,5 @@ For reference, here are all the 32 commands, their number, and some of the chara
     ===================================================
 
 Also, [here](https://tio.run/nexus/befunge-98#@1@nbe2gp6qgbq38/39IfnZqnoJHalEqAA) is a program that will Tell you what command a given token will be translated to. Just put the token in the "input" slot
+
+[This](https://tio.run/nexus/befunge-98#@69cVmelrqCrqGiklaWqp82lbuOgp/r/v3N@SqqCR2pRKgA) program will convert a Del|m|t program to commands using the default delimiter (` `)
