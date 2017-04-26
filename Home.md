@@ -50,8 +50,8 @@ Here is a table of all 32 commands, what they do, and their [Befunge](http://qua
 		|		|
 	   26	|	"'	|	Push the ASCII values of the next token backwards onto the stack. Do not execute that token.
 		|		|	
-	   27	|  N/a	|	Push -1. Push the current delimiter backwards onto the stack
-	   28	|  N/a	|	Pop values v1, v2, etc until vN <0. Set the delimiter to the string with ASCII values v1, v2, ... v(N-1). This is the inverse of #27
+	   27	|      N/a	|	Push -1. Push the current delimiter backwards onto the stack
+	   28	|      N/a	|	Pop values v1, v2, etc until vN <0. Set the delimiter to the string with ASCII values v1, v2, ... v(N-1). This is the inverse of #27
 		|		|	This will exit with an error code of 2 if the delimiter is invalid regex
 		|		|	
 	   29	|	j	|	Pop a. Do not execute the next a commands.
